@@ -936,7 +936,7 @@ stUsers ChangeUserData(string Username)
     User.Username = Username;
 
     cout << "Password : ";
-    cin >> ws, User.Password;
+    cin >> User.Password;
 
     cout << "Permissions : ";
     cin >> User.Permissions;
